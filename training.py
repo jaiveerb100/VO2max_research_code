@@ -20,7 +20,7 @@ import random
 
 
 data_dir = "data_int"  
-csv_files = sorted(glob(f"{data_dir}/Copy of sbj_*.csv"))
+csv_files = sorted(glob(f"{data_dir}/sbj_*.csv"))
 
 # Define constants
 n_length = 20  # Length of each sample
